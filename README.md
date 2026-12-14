@@ -21,4 +21,6 @@ Capture d'images pour l'entrainement du modèle Edge Impulse
 
 Identification et affichage dans le fenêtre Serial de l'IDE Arduino
 
+Attention : il faut d'abord charger la librairie (fichier .zip) dans l'IDE.
+
 
