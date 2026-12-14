@@ -1,7 +1,7 @@
 # ESP32S3-CAM-Classification-panneaux
 Identification de 8 panneaux routiers avec l'ESP32S3-CAM Freenove
 
-<img width="298" height="320" alt="vitesse limite 30" src="https://github.com/user-attachments/assets/9ffceb86-8d86-4dd3-be61-c8b4bfeccf56" />
+<img width="100" height="100" alt="vitesse limite 30" src="https://github.com/user-attachments/assets/9ffceb86-8d86-4dd3-be61-c8b4bfeccf56" />
 <img width="400" height="403" alt="stop" src="https://github.com/user-attachments/assets/2d891a37-4ea2-43ed-a759-a6bd0fa04d8f" />
 <img width="320" height="320" alt="stationnement interdit" src="https://github.com/user-attachments/assets/bf12a87f-1c1f-4177-b2eb-96cf749861fb" />
 <img width="392" height="393" alt="sens unique" src="https://github.com/user-attachments/assets/e3d34a4b-7302-4d5c-b2f3-238b5b9c974d" />
